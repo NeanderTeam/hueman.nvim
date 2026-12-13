@@ -115,6 +115,26 @@ for _, group in ipairs({
 	assert(next(hl(group)) ~= nil, "undefined group: " .. group)
 end
 
+-- Search, link and float border colors have their own palette keys.
+load({
+	palette = {
+		search_bg = "#110000",
+		search_fg = "#220000",
+		search_current_bg = "#330000",
+		search_current_fg = "#440000",
+		url = "#550000",
+		float_border = "#660000",
+	},
+})
+assert(hex(hl("Search").bg) == "#110000" and hex(hl("Search").fg) == "#220000", "Search")
+for _, group in ipairs({ "IncSearch", "CurSearch" }) do
+	assert(hex(hl(group).bg) == "#330000" and hex(hl(group).fg) == "#440000", group)
+end
+for _, group in ipairs({ "@markup.link", "@markup.link.url", "@string.special.url" }) do
+	assert(hex(hl(group).fg) == "#550000", group)
+end
+assert(hex(hl("FloatBorder").fg) == "#660000", "FloatBorder")
+
 -- Lualine theme follows the loaded palette.
 load({ palette = { blue = "#0000ff" } })
 local theme = require("lualine.themes.hueman")

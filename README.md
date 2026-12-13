@@ -82,7 +82,8 @@ end
 ```
 
 Palette keys: `bg`, `bg_alt`, `bg_float`, `selection`, `border`, `fg`,
-`fg_dim`, `muted`, `cursor`, `cursor_text`, the eight ANSI colors (`black`,
+`fg_dim`, `muted`, `cursor`, `cursor_text`, `search_bg`, `search_fg`,
+`search_current_bg`, `search_current_fg`, `url`, `float_border`, the eight ANSI colors (`black`,
 `red`, `green`, `yellow`, `blue`, `magenta`, `cyan`, `white`) and their
 `bright_` variants.
 

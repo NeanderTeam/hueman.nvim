@@ -13,6 +13,12 @@ M.fallback = {
 	muted = "#414868",
 	cursor = "#c0caf5",
 	cursor_text = "#1a1b2e",
+	search_bg = "#e0af68",
+	search_fg = "#1a1b2e",
+	search_current_bg = "#bb9af7",
+	search_current_fg = "#1a1b2e",
+	url = "#7dcfff",
+	float_border = "#7aa2f7",
 
 	black = "#15161e",
 	red = "#f7768e",

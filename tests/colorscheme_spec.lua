@@ -135,6 +135,12 @@ for _, group in ipairs({ "@markup.link", "@markup.link.url", "@string.special.ur
 end
 assert(hex(hl("FloatBorder").fg) == "#660000", "FloatBorder")
 
+-- The cursor line stands out above the background, not below it.
+load({ palette = { bg = "#111212", bg_alt = "#090a0a", bg_float = "#242522" } })
+for _, group in ipairs({ "CursorLine", "CursorColumn" }) do
+	assert(hex(hl(group).bg) == "#242522", group)
+end
+
 -- Lualine theme follows the loaded palette.
 load({ palette = { blue = "#0000ff" } })
 local theme = require("lualine.themes.hueman")
